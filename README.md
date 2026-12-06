@@ -4,15 +4,15 @@ A daily-updated open dataset comparing advertised starting hourly wages in activ
 
 ## Latest Snapshot
 
-- **Snapshot date:** 5 December 2026 (`2026-12-05T15:48:54Z`)
-- **Active UK hourly GBP ads counted:** 1,654 across 92 employers
-- **Starting at £13.21/hr or more (April 2027 NLW):** **60.9%** (1,008 of 1,654 roles)
-- **Top of pay range reaching £13.21/hr+:** 64.6% (1,068 roles)
-- **Starting at £11.27/hr+ (April 2027 age 18 to 20 rate):** 96.9% (1,603 roles)
+- **Snapshot date:** 6 December 2026 (`2026-12-06T13:20:45Z`)
+- **Active UK hourly GBP ads counted:** 1,643 across 91 employers
+- **Starting at £13.21/hr or more (April 2027 NLW):** **61.5%** (1,010 of 1,643 roles)
+- **Top of pay range reaching £13.21/hr+:** 65.1% (1,070 roles)
+- **Starting at £11.27/hr+ (April 2027 age 18 to 20 rate):** 96.9% (1,592 roles)
 - **Starting hourly pay distribution:** median **£14.00/hr** (25th to 75th percentile: £13.00 to £24.00; min £5.00, max £195.00)
-- **Retail and Hospitality gap:** only **28.9%** (68 of 235, median £13.00/hr) currently start at £13.21/hr or above (71.1% start below the April 2027 floor)
-- **Sector contrast:** Healthcare is at **91.7%** (421 roles, median £26.00), while Care and Social Work sits at **34.2%** (76 roles) and Customer Support at **27.8%** (133 roles)
-- **Major high-volume consumer employers:** Asda (36.2% of 188, median £13.10), B&Q (32.3% of 124, median £13.10), Nando’s (14.6% of 103, median £13.00), Bupa (47.6% of 84, median £13.10), Moto Hospitality (12.1% of 33, median £13.00)
+- **Retail and Hospitality gap:** only **30.1%** (68 of 226, median £13.00/hr) currently start at £13.21/hr or above (69.9% start below the April 2027 floor)
+- **Sector contrast:** Healthcare is at **92.3%** (418 roles, median £26.50), while Care and Social Work sits at **34.2%** (76 roles) and Customer Support at **27.5%** (131 roles)
+- **Major high-volume consumer employers:** Asda (36.0% of 186, median £13.10), B&Q (32.5% of 123, median £13.10), Nando’s (17.5% of 97, median £13.00), Bupa (47.6% of 84, median £13.10), Moto Hospitality (12.1% of 33, median £13.00)
 - **Live interactive page & tables:** [https://jobsdato.com/data/uk-hourly-pay-2027](https://jobsdato.com/data/uk-hourly-pay-2027)
 - **Direct live JSON API (no auth):** [https://jobsdato.com/api/public/uk-hourly-pay-2027](https://jobsdato.com/api/public/uk-hourly-pay-2027)
 - **Direct live CSV export:** [https://jobsdato.com/data/uk-hourly-pay-2027.csv](https://jobsdato.com/data/uk-hourly-pay-2027.csv)
@@ -30,9 +30,9 @@ Top 25 UK employers with at least 5 active ads stating an explicit hourly GBP ra
 | Employer | Hourly ads | Start £13.21+ | Share £13.21+ | Median starting | Starting range |
 |---|---:|---:|---:|---:|---|
 | [Pulse Healthcare](https://jobsdato.com/companies/pulse-healthcare) | 477 | 464 | 97.3% | £27.00 | £5.00 to £195.00 |
-| [Asda](https://jobsdato.com/companies/asda) | 188 | 68 | 36.2% | £13.10 | £13.00 to £17.17 |
-| [B&Q](https://jobsdato.com/companies/b-q) | 124 | 40 | 32.3% | £13.10 | £13.00 to £15.00 |
-| [Nando’s](https://jobsdato.com/companies/nandos) | 103 | 15 | 14.6% | £13.00 | £12.71 to £14.00 |
+| [Asda](https://jobsdato.com/companies/asda) | 186 | 67 | 36.0% | £13.10 | £13.00 to £17.17 |
+| [B&Q](https://jobsdato.com/companies/b-q) | 123 | 40 | 32.5% | £13.10 | £13.00 to £15.00 |
+| [Nando’s](https://jobsdato.com/companies/nandos) | 97 | 17 | 17.5% | £13.00 | £12.71 to £14.00 |
 | [Bupa](https://jobsdato.com/companies/bupa) | 84 | 40 | 47.6% | £13.10 | £12.00 to £32.00 |
 | [Nuffield Health](https://jobsdato.com/companies/nuffield-health) | 46 | 8 | 17.4% | £13.00 | £12.84 to £32.00 |
 | [Swissport International AG](https://jobsdato.com/companies/swissport-international-ag) | 36 | 19 | 52.8% | £13.35 | £12.91 to £15.60 |
@@ -42,16 +42,16 @@ Top 25 UK employers with at least 5 active ads stating an explicit hourly GBP ra
 | [Liquid Personnel](https://jobsdato.com/companies/liquid-personnel) | 29 | 29 | 100.0% | £35.00 | £14.00 to £46.00 |
 | [LMP Group](https://jobsdato.com/companies/lmp-group) | 23 | 1 | 4.3% | £8.00 | £8.00 to £14.00 |
 | [FedEx](https://jobsdato.com/companies/fedex-32798a) | 22 | 22 | 100.0% | £15.00 | £13.29 to £22.00 |
+| [David Lloyd](https://jobsdato.com/companies/david-lloyd) | 21 | 15 | 71.4% | £13.30 | £13.00 to £28.00 |
 | [Bright Horizons](https://jobsdato.com/companies/bright-horizons-01c0b1) | 21 | 11 | 52.4% | £13.50 | £12.00 to £15.00 |
 | [Explore Learning](https://jobsdato.com/companies/explore-learning) | 21 | 0 | 0.0% | £8.00 | £8.00 to £8.40 |
 | [Hilton Worldwide Holdings](https://jobsdato.com/companies/hilton-worldwide-holdings) | 20 | 11 | 55.0% | £13.63 | £12.71 to £15.00 |
-| [David Lloyd](https://jobsdato.com/companies/david-lloyd) | 18 | 13 | 72.2% | £13.30 | £13.00 to £28.00 |
 | [EMED Group](https://jobsdato.com/companies/emed-group) | 18 | 5 | 27.8% | £13.00 | £12.71 to £14.80 |
-| [Circle Health](https://jobsdato.com/companies/circle-health) | 18 | 0 | 0.0% | £13.00 | £12.71 to £13.00 |
 | [Arriva](https://jobsdato.com/companies/arriva) | 15 | 9 | 60.0% | £14.80 | £12.71 to £29.00 |
 | [Making Space Charity](https://jobsdato.com/companies/making-space-charity) | 15 | 5 | 33.3% | £13.12 | £13.12 to £30.00 |
 | [Cancer Research UK](https://jobsdato.com/companies/cancer-research-uk-81042c) | 15 | 4 | 26.7% | £13.00 | £12.71 to £13.36 |
 | [Vodafone](https://jobsdato.com/companies/vodafone) | 14 | 14 | 100.0% | £13.72 | £13.45 to £15.10 |
+| [Circle Health](https://jobsdato.com/companies/circle-health) | 14 | 0 | 0.0% | £12.86 | £12.71 to £13.00 |
 | [Smollan](https://jobsdato.com/companies/smollan-5a1b23) | 13 | 10 | 76.9% | £14.99 | £12.71 to £15.71 |
 | [apetito](https://jobsdato.com/companies/apetito) | 12 | 12 | 100.0% | £13.45 | £13.45 to £14.09 |
 
@@ -61,18 +61,18 @@ Top 25 UK employers with at least 5 active ads stating an explicit hourly GBP ra
 
 | Role category | Hourly ads | Start £13.21+ | Share £13.21+ | Median starting | Starting range |
 |---|---:|---:|---:|---:|---|
-| Healthcare | 421 | 386 | 91.7% | £26.00 | £5.00 to £125.00 |
-| Retail and Hospitality | 235 | 68 | 28.9% | £13.00 | £8.50 to £17.30 |
-| Driver | 138 | 68 | 49.3% | £13.10 | £5.00 to £21.40 |
-| Customer Support | 133 | 37 | 27.8% | £13.10 | £12.75 to £15.10 |
+| Healthcare | 418 | 386 | 92.3% | £26.50 | £5.00 to £125.00 |
+| Retail and Hospitality | 226 | 68 | 30.1% | £13.00 | £8.50 to £17.30 |
+| Driver | 138 | 69 | 50.0% | £13.27 | £5.00 to £21.40 |
+| Customer Support | 131 | 36 | 27.5% | £13.10 | £12.75 to £15.10 |
 | Care and Social Work | 76 | 26 | 34.2% | £13.05 | £8.00 to £41.12 |
-| Teaching and Education | 66 | 23 | 34.8% | £9.50 | £8.00 to £56.96 |
-| Internship | 47 | 16 | 34.0% | £12.71 | £8.00 to £16.00 |
-| Cleaning and Housekeeping | 38 | 10 | 26.3% | £13.00 | £12.00 to £16.12 |
+| Teaching and Education | 67 | 24 | 35.8% | £10.00 | £8.00 to £56.96 |
+| Internship | 48 | 17 | 35.4% | £12.71 | £8.00 to £16.14 |
+| Cleaning and Housekeeping | 39 | 10 | 25.6% | £13.00 | £12.00 to £16.12 |
+| Technician and Trades | 36 | 35 | 97.2% | £20.00 | £5.00 to £51.00 |
 | Research and Science | 35 | 34 | 97.1% | £25.00 | £13.00 to £55.00 |
-| Administrative | 35 | 16 | 45.7% | £13.10 | £9.00 to £22.00 |
-| Technician and Trades | 34 | 32 | 94.1% | £20.00 | £5.00 to £51.00 |
-| Warehouse | 30 | 16 | 53.3% | £13.32 | £12.71 to £16.00 |
+| Administrative | 32 | 16 | 50.0% | £13.29 | £9.00 to £22.00 |
+| Warehouse | 29 | 15 | 51.7% | £13.29 | £12.71 to £16.00 |
 | Nursing | 22 | 22 | 100.0% | £21.50 | £17.50 to £35.20 |
 | Consultant | 18 | 18 | 100.0% | £90.00 | £45.00 to £195.00 |
 | Sales | 8 | 7 | 87.5% | £14.00 | £13.00 to £15.45 |
@@ -85,26 +85,26 @@ Top 20 UK cities with at least 5 qualifying UK hourly GBP ads, sorted by hourly 
 
 | City | Hourly ads | Start £13.21+ | Share £13.21+ | Median starting | Starting range |
 |---|---:|---:|---:|---:|---|
-| [London](https://jobsdato.com/jobs/london) | 467 | 430 | 92.1% | £25.00 | £5.00 to £195.00 |
-| [Manchester](https://jobsdato.com/jobs/manchester) | 60 | 46 | 76.7% | £19.53 | £9.00 to £90.00 |
+| [London](https://jobsdato.com/jobs/london) | 466 | 431 | 92.5% | £25.00 | £5.00 to £195.00 |
+| [Manchester](https://jobsdato.com/jobs/manchester) | 59 | 45 | 76.3% | £20.00 | £9.00 to £90.00 |
 | [Birmingham](https://jobsdato.com/jobs/birmingham) | 37 | 29 | 78.4% | £25.00 | £8.00 to £120.00 |
-| [Leeds](https://jobsdato.com/jobs/leeds) | 27 | 18 | 66.7% | £15.08 | £12.71 to £55.00 |
-| [Edinburgh](https://jobsdato.com/jobs/edinburgh) | 27 | 8 | 29.6% | £13.00 | £12.71 to £50.00 |
-| [Bristol](https://jobsdato.com/jobs/bristol) | 23 | 18 | 78.3% | £24.00 | £12.71 to £41.00 |
+| [Edinburgh](https://jobsdato.com/jobs/edinburgh) | 28 | 8 | 28.6% | £13.00 | £12.71 to £50.00 |
+| [Leeds](https://jobsdato.com/jobs/leeds) | 26 | 17 | 65.4% | £16.54 | £12.71 to £55.00 |
+| [Bristol](https://jobsdato.com/jobs/bristol) | 22 | 18 | 81.8% | £25.00 | £12.71 to £41.00 |
 | [Belfast](https://jobsdato.com/jobs/belfast) | 22 | 14 | 63.6% | £13.57 | £12.21 to £36.00 |
-| [Cambridge](https://jobsdato.com/jobs/cambridge) | 16 | 10 | 62.5% | £14.00 | £12.90 to £45.00 |
 | [Glasgow](https://jobsdato.com/jobs/glasgow) | 16 | 8 | 50.0% | £15.05 | £8.00 to £90.00 |
+| [Cambridge](https://jobsdato.com/jobs/cambridge) | 15 | 10 | 66.7% | £14.00 | £12.90 to £45.00 |
 | Brighton | 9 | 6 | 66.7% | £35.00 | £13.00 to £35.00 |
 | Croydon | 7 | 5 | 71.4% | £15.94 | £8.00 to £27.00 |
 | Carlisle | 7 | 4 | 57.1% | £13.31 | £13.00 to £19.00 |
 | Inverness | 7 | 4 | 57.1% | £13.49 | £13.00 to £14.77 |
 | Norwich | 6 | 4 | 66.7% | £13.85 | £8.00 to £17.00 |
 | Cobham | 6 | 3 | 50.0% | £13.23 | £13.00 to £14.00 |
+| Bicester | 6 | 2 | 33.3% | £13.00 | £13.00 to £19.50 |
 | Hull | 6 | 2 | 33.3% | £13.02 | £13.00 to £16.16 |
+| Ipswich | 6 | 2 | 33.3% | £13.00 | £9.00 to £17.50 |
 | Newtownabbey | 6 | 0 | 0.0% | £13.10 | £13.10 to £13.10 |
 | Scunthorpe | 5 | 2 | 40.0% | £13.00 | £12.71 to £16.55 |
-| Ipswich | 5 | 1 | 20.0% | £13.00 | £9.00 to £13.75 |
-| Reading | 5 | 1 | 20.0% | £13.00 | £8.00 to £20.00 |
 
 ## Methodology & Caveats
 
@@ -176,7 +176,7 @@ This dataset and repository are licensed under the [Creative Commons Attribution
 Suggested attribution line:
 
 ```text
-Source: RoleFinder UK Hourly Pay vs. April 2027 National Living Wage dataset (https://jobsdato.com/data/uk-hourly-pay-2027), snapshot 2026-12-05, CC BY 4.0.
+Source: RoleFinder UK Hourly Pay vs. April 2027 National Living Wage dataset (https://jobsdato.com/data/uk-hourly-pay-2027), snapshot 2026-12-06, CC BY 4.0.
 ```
 
 BibTeX:
@@ -186,7 +186,7 @@ BibTeX:
   author       = {{RoleFinder (jobsdato.com)}},
   title        = {{UK Hourly Pay vs. April 2027 National Living Wage (£13.21/hr) Open Dataset}},
   year         = {2026},
-  version      = {2026-12-05},
+  version      = {2026-12-06},
   publisher    = {RoleFinder},
   url          = {https://jobsdato.com/data/uk-hourly-pay-2027},
   license      = {CC-BY-4.0}

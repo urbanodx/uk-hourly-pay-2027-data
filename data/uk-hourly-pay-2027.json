@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-05T15:48:54Z",
+  "generated_at": "2026-12-06T13:20:45Z",
   "nlw_2027_gbp": 13.21,
   "rate_18_20_2027_gbp": 11.27,
   "effective_date": "2027-04-01",
   "totals": {
-    "active": 1654,
-    "at_or_above_nlw": 1008,
-    "share_at_or_above_nlw": 60.9,
-    "max_at_or_above_nlw": 1068,
-    "share_max_at_or_above_nlw": 64.6,
-    "at_or_above_18_20": 1603,
+    "active": 1643,
+    "at_or_above_nlw": 1010,
+    "share_at_or_above_nlw": 61.5,
+    "max_at_or_above_nlw": 1070,
+    "share_max_at_or_above_nlw": 65.1,
+    "at_or_above_18_20": 1592,
     "share_at_or_above_18_20": 96.9,
     "p25_gbp_hour": 13.0,
     "p50_gbp_hour": 14.0,
     "p75_gbp_hour": 24.0,
     "min_gbp_hour": 5.0,
     "max_gbp_hour": 195.0,
-    "employers_count": 92
+    "employers_count": 91
   },
   "by_employer": [
     {
@@ -34,9 +34,9 @@
       "slug": "asda",
       "company_slug": "asda",
       "name": "Asda",
-      "active": 188,
-      "at_or_above_nlw": 68,
-      "share_at_or_above_nlw": 36.2,
+      "active": 186,
+      "at_or_above_nlw": 67,
+      "share_at_or_above_nlw": 36.0,
       "median_gbp_hour": 13.1,
       "min_gbp_hour": 13.0,
       "max_gbp_hour": 17.17
@@ -45,9 +45,9 @@
       "slug": "b-q",
       "company_slug": "b-q",
       "name": "B&Q",
-      "active": 124,
+      "active": 123,
       "at_or_above_nlw": 40,
-      "share_at_or_above_nlw": 32.3,
+      "share_at_or_above_nlw": 32.5,
       "median_gbp_hour": 13.1,
       "min_gbp_hour": 13.0,
       "max_gbp_hour": 15.0
@@ -56,9 +56,9 @@
       "slug": "nandos",
       "company_slug": "nandos",
       "name": "Nando’s",
-      "active": 103,
-      "at_or_above_nlw": 15,
-      "share_at_or_above_nlw": 14.6,
+      "active": 97,
+      "at_or_above_nlw": 17,
+      "share_at_or_above_nlw": 17.5,
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 14.0
@@ -163,6 +163,17 @@
       "max_gbp_hour": 22.0
     },
     {
+      "slug": "david-lloyd",
+      "company_slug": "david-lloyd",
+      "name": "David Lloyd",
+      "active": 21,
+      "at_or_above_nlw": 15,
+      "share_at_or_above_nlw": 71.4,
+      "median_gbp_hour": 13.3,
+      "min_gbp_hour": 13.0,
+      "max_gbp_hour": 28.0
+    },
+    {
       "slug": "bright-horizons-01c0b1",
       "company_slug": "bright-horizons-01c0b1",
       "name": "Bright Horizons",
@@ -196,17 +207,6 @@
       "max_gbp_hour": 15.0
     },
     {
-      "slug": "david-lloyd",
-      "company_slug": "david-lloyd",
-      "name": "David Lloyd",
-      "active": 18,
-      "at_or_above_nlw": 13,
-      "share_at_or_above_nlw": 72.2,
-      "median_gbp_hour": 13.3,
-      "min_gbp_hour": 13.0,
-      "max_gbp_hour": 28.0
-    },
-    {
       "slug": "emed-group",
       "company_slug": "emed-group",
       "name": "EMED Group",
@@ -216,17 +216,6 @@
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 14.8
-    },
-    {
-      "slug": "circle-health",
-      "company_slug": "circle-health",
-      "name": "Circle Health",
-      "active": 18,
-      "at_or_above_nlw": 0,
-      "share_at_or_above_nlw": 0.0,
-      "median_gbp_hour": 13.0,
-      "min_gbp_hour": 12.71,
-      "max_gbp_hour": 13.0
     },
     {
       "slug": "arriva",
@@ -273,6 +262,17 @@
       "max_gbp_hour": 15.1
     },
     {
+      "slug": "circle-health",
+      "company_slug": "circle-health",
+      "name": "Circle Health",
+      "active": 14,
+      "at_or_above_nlw": 0,
+      "share_at_or_above_nlw": 0.0,
+      "median_gbp_hour": 12.86,
+      "min_gbp_hour": 12.71,
+      "max_gbp_hour": 13.0
+    },
+    {
       "slug": "smollan-5a1b23",
       "company_slug": "smollan-5a1b23",
       "name": "Smollan",
@@ -299,19 +299,19 @@
     {
       "slug": "healthcare",
       "name": "Healthcare",
-      "active": 421,
+      "active": 418,
       "at_or_above_nlw": 386,
-      "share_at_or_above_nlw": 91.7,
-      "median_gbp_hour": 26.0,
+      "share_at_or_above_nlw": 92.3,
+      "median_gbp_hour": 26.5,
       "min_gbp_hour": 5.0,
       "max_gbp_hour": 125.0
     },
     {
       "slug": "retail",
       "name": "Retail and Hospitality",
-      "active": 235,
+      "active": 226,
       "at_or_above_nlw": 68,
-      "share_at_or_above_nlw": 28.9,
+      "share_at_or_above_nlw": 30.1,
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 8.5,
       "max_gbp_hour": 17.3
@@ -320,18 +320,18 @@
       "slug": "driver",
       "name": "Driver",
       "active": 138,
-      "at_or_above_nlw": 68,
-      "share_at_or_above_nlw": 49.3,
-      "median_gbp_hour": 13.1,
+      "at_or_above_nlw": 69,
+      "share_at_or_above_nlw": 50.0,
+      "median_gbp_hour": 13.27,
       "min_gbp_hour": 5.0,
       "max_gbp_hour": 21.4
     },
     {
       "slug": "customer-support",
       "name": "Customer Support",
-      "active": 133,
-      "at_or_above_nlw": 37,
-      "share_at_or_above_nlw": 27.8,
+      "active": 131,
+      "at_or_above_nlw": 36,
+      "share_at_or_above_nlw": 27.5,
       "median_gbp_hour": 13.1,
       "min_gbp_hour": 12.75,
       "max_gbp_hour": 15.1
@@ -349,32 +349,42 @@
     {
       "slug": "teacher",
       "name": "Teaching and Education",
-      "active": 66,
-      "at_or_above_nlw": 23,
-      "share_at_or_above_nlw": 34.8,
-      "median_gbp_hour": 9.5,
+      "active": 67,
+      "at_or_above_nlw": 24,
+      "share_at_or_above_nlw": 35.8,
+      "median_gbp_hour": 10.0,
       "min_gbp_hour": 8.0,
       "max_gbp_hour": 56.96
     },
     {
       "slug": "internship",
       "name": "Internship",
-      "active": 47,
-      "at_or_above_nlw": 16,
-      "share_at_or_above_nlw": 34.0,
+      "active": 48,
+      "at_or_above_nlw": 17,
+      "share_at_or_above_nlw": 35.4,
       "median_gbp_hour": 12.71,
       "min_gbp_hour": 8.0,
-      "max_gbp_hour": 16.0
+      "max_gbp_hour": 16.14
     },
     {
       "slug": "cleaning",
       "name": "Cleaning and Housekeeping",
-      "active": 38,
+      "active": 39,
       "at_or_above_nlw": 10,
-      "share_at_or_above_nlw": 26.3,
+      "share_at_or_above_nlw": 25.6,
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 12.0,
       "max_gbp_hour": 16.12
+    },
+    {
+      "slug": "technician",
+      "name": "Technician and Trades",
+      "active": 36,
+      "at_or_above_nlw": 35,
+      "share_at_or_above_nlw": 97.2,
+      "median_gbp_hour": 20.0,
+      "min_gbp_hour": 5.0,
+      "max_gbp_hour": 51.0
     },
     {
       "slug": "research",
@@ -389,30 +399,20 @@
     {
       "slug": "administrative",
       "name": "Administrative",
-      "active": 35,
+      "active": 32,
       "at_or_above_nlw": 16,
-      "share_at_or_above_nlw": 45.7,
-      "median_gbp_hour": 13.1,
+      "share_at_or_above_nlw": 50.0,
+      "median_gbp_hour": 13.29,
       "min_gbp_hour": 9.0,
       "max_gbp_hour": 22.0
     },
     {
-      "slug": "technician",
-      "name": "Technician and Trades",
-      "active": 34,
-      "at_or_above_nlw": 32,
-      "share_at_or_above_nlw": 94.1,
-      "median_gbp_hour": 20.0,
-      "min_gbp_hour": 5.0,
-      "max_gbp_hour": 51.0
-    },
-    {
       "slug": "warehouse",
       "name": "Warehouse",
-      "active": 30,
-      "at_or_above_nlw": 16,
-      "share_at_or_above_nlw": 53.3,
-      "median_gbp_hour": 13.32,
+      "active": 29,
+      "at_or_above_nlw": 15,
+      "share_at_or_above_nlw": 51.7,
+      "median_gbp_hour": 13.29,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 16.0
     },
@@ -472,9 +472,9 @@
       "slug": "london",
       "hub_slug": "london",
       "name": "London",
-      "active": 467,
-      "at_or_above_nlw": 430,
-      "share_at_or_above_nlw": 92.1,
+      "active": 466,
+      "at_or_above_nlw": 431,
+      "share_at_or_above_nlw": 92.5,
       "median_gbp_hour": 25.0,
       "min_gbp_hour": 5.0,
       "max_gbp_hour": 195.0
@@ -483,10 +483,10 @@
       "slug": "manchester",
       "hub_slug": "manchester",
       "name": "Manchester",
-      "active": 60,
-      "at_or_above_nlw": 46,
-      "share_at_or_above_nlw": 76.7,
-      "median_gbp_hour": 19.53,
+      "active": 59,
+      "at_or_above_nlw": 45,
+      "share_at_or_above_nlw": 76.3,
+      "median_gbp_hour": 20.0,
       "min_gbp_hour": 9.0,
       "max_gbp_hour": 90.0
     },
@@ -502,35 +502,35 @@
       "max_gbp_hour": 120.0
     },
     {
-      "slug": "leeds",
-      "hub_slug": "leeds",
-      "name": "Leeds",
-      "active": 27,
-      "at_or_above_nlw": 18,
-      "share_at_or_above_nlw": 66.7,
-      "median_gbp_hour": 15.08,
-      "min_gbp_hour": 12.71,
-      "max_gbp_hour": 55.0
-    },
-    {
       "slug": "edinburgh",
       "hub_slug": "edinburgh",
       "name": "Edinburgh",
-      "active": 27,
+      "active": 28,
       "at_or_above_nlw": 8,
-      "share_at_or_above_nlw": 29.6,
+      "share_at_or_above_nlw": 28.6,
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 50.0
     },
     {
+      "slug": "leeds",
+      "hub_slug": "leeds",
+      "name": "Leeds",
+      "active": 26,
+      "at_or_above_nlw": 17,
+      "share_at_or_above_nlw": 65.4,
+      "median_gbp_hour": 16.54,
+      "min_gbp_hour": 12.71,
+      "max_gbp_hour": 55.0
+    },
+    {
       "slug": "bristol",
       "hub_slug": "bristol",
       "name": "Bristol",
-      "active": 23,
+      "active": 22,
       "at_or_above_nlw": 18,
-      "share_at_or_above_nlw": 78.3,
-      "median_gbp_hour": 24.0,
+      "share_at_or_above_nlw": 81.8,
+      "median_gbp_hour": 25.0,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 41.0
     },
@@ -546,17 +546,6 @@
       "max_gbp_hour": 36.0
     },
     {
-      "slug": "cambridge",
-      "hub_slug": "cambridge",
-      "name": "Cambridge",
-      "active": 16,
-      "at_or_above_nlw": 10,
-      "share_at_or_above_nlw": 62.5,
-      "median_gbp_hour": 14.0,
-      "min_gbp_hour": 12.9,
-      "max_gbp_hour": 45.0
-    },
-    {
       "slug": "glasgow",
       "hub_slug": "glasgow",
       "name": "Glasgow",
@@ -566,6 +555,17 @@
       "median_gbp_hour": 15.05,
       "min_gbp_hour": 8.0,
       "max_gbp_hour": 90.0
+    },
+    {
+      "slug": "cambridge",
+      "hub_slug": "cambridge",
+      "name": "Cambridge",
+      "active": 15,
+      "at_or_above_nlw": 10,
+      "share_at_or_above_nlw": 66.7,
+      "median_gbp_hour": 14.0,
+      "min_gbp_hour": 12.9,
+      "max_gbp_hour": 45.0
     },
     {
       "slug": "brighton",
@@ -634,6 +634,17 @@
       "max_gbp_hour": 14.0
     },
     {
+      "slug": "bicester",
+      "hub_slug": "",
+      "name": "Bicester",
+      "active": 6,
+      "at_or_above_nlw": 2,
+      "share_at_or_above_nlw": 33.3,
+      "median_gbp_hour": 13.0,
+      "min_gbp_hour": 13.0,
+      "max_gbp_hour": 19.5
+    },
+    {
       "slug": "hull",
       "hub_slug": "",
       "name": "Hull",
@@ -643,6 +654,17 @@
       "median_gbp_hour": 13.02,
       "min_gbp_hour": 13.0,
       "max_gbp_hour": 16.16
+    },
+    {
+      "slug": "ipswich",
+      "hub_slug": "",
+      "name": "Ipswich",
+      "active": 6,
+      "at_or_above_nlw": 2,
+      "share_at_or_above_nlw": 33.3,
+      "median_gbp_hour": 13.0,
+      "min_gbp_hour": 9.0,
+      "max_gbp_hour": 17.5
     },
     {
       "slug": "newtownabbey",
@@ -665,28 +687,6 @@
       "median_gbp_hour": 13.0,
       "min_gbp_hour": 12.71,
       "max_gbp_hour": 16.55
-    },
-    {
-      "slug": "ipswich",
-      "hub_slug": "",
-      "name": "Ipswich",
-      "active": 5,
-      "at_or_above_nlw": 1,
-      "share_at_or_above_nlw": 20.0,
-      "median_gbp_hour": 13.0,
-      "min_gbp_hour": 9.0,
-      "max_gbp_hour": 13.75
-    },
-    {
-      "slug": "reading",
-      "hub_slug": "",
-      "name": "Reading",
-      "active": 5,
-      "at_or_above_nlw": 1,
-      "share_at_or_above_nlw": 20.0,
-      "median_gbp_hour": 13.0,
-      "min_gbp_hour": 8.0,
-      "max_gbp_hour": 20.0
     }
   ],
   "notes": [
