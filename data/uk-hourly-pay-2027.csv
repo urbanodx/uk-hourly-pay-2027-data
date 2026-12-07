@@ -1,64 +1,65 @@
 section,slug,name,active,at_or_above_13_21,share_at_or_above_13_21,median_gbp_hour,min_gbp_hour,max_gbp_hour
-total,united-kingdom,All UK hourly GBP ads,1643,1010,61.5,14.0,5.0,195.0
-employer,pulse-healthcare,Pulse Healthcare,477,464,97.3,27.0,5.0,195.0
-employer,asda,Asda,186,67,36.0,13.1,13.0,17.17
-employer,b-q,B&Q,123,40,32.5,13.1,13.0,15.0
-employer,nandos,Nando’s,97,17,17.5,13.0,12.71,14.0
-employer,bupa,Bupa,84,40,47.6,13.1,12.0,32.0
-employer,nuffield-health,Nuffield Health,46,8,17.4,13.0,12.84,32.0
-employer,swissport-international-ag,Swissport International AG,36,19,52.8,13.35,12.91,15.6
-employer,stagecoach,Stagecoach,33,29,87.9,15.0,13.0,24.1
-employer,moto-hospitality,Moto Hospitality,33,4,12.1,13.0,12.9,14.9
+total,united-kingdom,All UK hourly GBP ads,2584,1688,65.3,13.68,5.0,195.0
+employer,pulse-healthcare,Pulse Healthcare,482,469,97.3,28.0,5.0,195.0
+employer,royal-mail,Royal Mail,237,224,94.5,13.68,12.71,16.24
+employer,asda,Asda,190,65,34.2,13.1,13.0,17.0
+employer,co-op-group,Co-op Group,139,82,59.0,13.24,13.04,17.02
+employer,b-q,B&Q,126,49,38.9,13.1,13.0,15.57
+employer,dck-group,DCK Group,118,16,13.6,12.71,12.71,14.71
+employer,nandos,Nando’s,96,20,20.8,13.0,12.71,14.0
+employer,bupa,Bupa,83,42,50.6,13.25,12.0,61.25
+employer,priory-group,Priory Group,79,76,96.2,13.45,12.71,92.05
+employer,pret-a-manger,Pret A Manger,66,49,74.2,13.82,12.75,15.25
+employer,sanctuary-housing-association,Sanctuary Housing Association,44,37,84.1,13.87,12.71,16.59
+employer,nuffield-health,Nuffield Health,40,4,10.0,13.0,12.84,30.0
+employer,g4s,G4S,37,24,64.9,14.09,12.71,16.52
+employer,biffa,Biffa,36,34,94.4,16.88,12.91,22.13
+employer,stagecoach,Stagecoach,35,31,88.6,15.0,12.21,25.73
+employer,busy-bees-nurseries,Busy Bees Nurseries,34,12,35.3,12.75,12.75,16.5
+employer,moto-hospitality,Moto Hospitality,33,5,15.2,13.0,12.9,14.9
+employer,liquid-personnel,Liquid Personnel,32,32,100.0,35.0,14.0,46.0
+employer,tesco,Tesco,32,32,100.0,13.7,13.28,15.59
+employer,swissport-international-ag,Swissport International AG,31,17,54.8,13.49,12.91,15.6
+employer,explore-learning,Explore Learning,31,0,0.0,8.4,8.0,8.4
 employer,travelex,Travelex,30,30,100.0,14.0,13.5,14.0
-employer,liquid-personnel,Liquid Personnel,29,29,100.0,35.0,14.0,46.0
-employer,lmp-group,LMP Group,23,1,4.3,8.0,8.0,14.0
-employer,fedex-32798a,FedEx,22,22,100.0,15.0,13.29,22.0
-employer,david-lloyd,David Lloyd,21,15,71.4,13.3,13.0,28.0
-employer,bright-horizons-01c0b1,Bright Horizons,21,11,52.4,13.5,12.0,15.0
-employer,explore-learning,Explore Learning,21,0,0.0,8.0,8.0,8.4
-employer,hilton-worldwide-holdings,Hilton Worldwide Holdings,20,11,55.0,13.63,12.71,15.0
-employer,emed-group,EMED Group,18,5,27.8,13.0,12.71,14.8
-employer,arriva,Arriva,15,9,60.0,14.8,12.71,29.0
-employer,making-space-charity,Making Space Charity,15,5,33.3,13.12,13.12,30.0
-employer,cancer-research-uk-81042c,Cancer Research UK,15,4,26.7,13.0,12.71,13.36
-employer,vodafone,Vodafone,14,14,100.0,13.72,13.45,15.1
-employer,circle-health,Circle Health,14,0,0.0,12.86,12.71,13.0
-employer,smollan-5a1b23,Smollan,13,10,76.9,14.99,12.71,15.71
-employer,apetito,apetito,12,12,100.0,13.45,13.45,14.09
-role,healthcare,Healthcare,418,386,92.3,26.5,5.0,125.0
-role,retail,Retail and Hospitality,226,68,30.1,13.0,8.5,17.3
-role,driver,Driver,138,69,50.0,13.27,5.0,21.4
-role,customer-support,Customer Support,131,36,27.5,13.1,12.75,15.1
-role,social-care,Care and Social Work,76,26,34.2,13.05,8.0,41.12
-role,teacher,Teaching and Education,67,24,35.8,10.0,8.0,56.96
-role,internship,Internship,48,17,35.4,12.71,8.0,16.14
-role,cleaning,Cleaning and Housekeeping,39,10,25.6,13.0,12.0,16.12
-role,technician,Technician and Trades,36,35,97.2,20.0,5.0,51.0
-role,research,Research and Science,35,34,97.1,25.0,13.0,55.0
-role,administrative,Administrative,32,16,50.0,13.29,9.0,22.0
-role,warehouse,Warehouse,29,15,51.7,13.29,12.71,16.0
-role,nurse,Nursing,22,22,100.0,21.5,17.5,35.2
-role,consultant,Consultant,18,18,100.0,90.0,45.0,195.0
-role,sales,Sales,8,7,87.5,14.0,13.0,15.45
-role,finance,Finance and Accounting,6,5,83.3,22.5,13.0,22.5
-role,manufacturing,Manufacturing and Production,6,3,50.0,13.55,12.21,19.0
-city,london,London,466,431,92.5,25.0,5.0,195.0
-city,manchester,Manchester,59,45,76.3,20.0,9.0,90.0
-city,birmingham,Birmingham,37,29,78.4,25.0,8.0,120.0
-city,edinburgh,Edinburgh,28,8,28.6,13.0,12.71,50.0
-city,leeds,Leeds,26,17,65.4,16.54,12.71,55.0
-city,bristol,Bristol,22,18,81.8,25.0,12.71,41.0
-city,belfast,Belfast,22,14,63.6,13.57,12.21,36.0
-city,glasgow,Glasgow,16,8,50.0,15.05,8.0,90.0
-city,cambridge,Cambridge,15,10,66.7,14.0,12.9,45.0
-city,brighton,Brighton,9,6,66.7,35.0,13.0,35.0
-city,croydon,Croydon,7,5,71.4,15.94,8.0,27.0
-city,carlisle,Carlisle,7,4,57.1,13.31,13.0,19.0
-city,inverness,Inverness,7,4,57.1,13.49,13.0,14.77
-city,norwich,Norwich,6,4,66.7,13.85,8.0,17.0
-city,cobham,Cobham,6,3,50.0,13.23,13.0,14.0
-city,bicester,Bicester,6,2,33.3,13.0,13.0,19.5
-city,hull,Hull,6,2,33.3,13.02,13.0,16.16
-city,ipswich,Ipswich,6,2,33.3,13.0,9.0,17.5
-city,newtownabbey,Newtownabbey,6,0,0.0,13.1,13.1,13.1
-city,scunthorpe,Scunthorpe,5,2,40.0,13.0,12.71,16.55
+employer,lmp-group,LMP Group,24,1,4.2,8.0,8.0,14.0
+employer,fedex-32798a,FedEx,23,23,100.0,15.0,13.29,22.0
+employer,abm-uk,ABM UK,21,16,76.2,13.6,12.71,20.89
+role,retail,Retail and Hospitality,466,134,28.8,13.0,8.5,35.0
+role,healthcare,Healthcare,432,397,91.9,27.0,5.0,125.0
+role,driver,Driver,409,334,81.7,13.68,5.0,21.4
+role,social-care,Care and Social Work,132,83,62.9,13.45,8.0,38.0
+role,customer-support,Customer Support,127,39,30.7,13.1,8.0,15.1
+role,sales,Sales,120,9,7.5,12.71,11.56,14.8
+role,cleaning,Cleaning and Housekeeping,91,42,46.2,13.1,12.0,17.66
+role,teacher,Teaching and Education,83,32,38.6,8.58,8.0,56.96
+role,internship,Internship,62,19,30.6,10.0,8.0,16.14
+role,technician,Technician and Trades,46,44,95.7,20.57,5.0,27.0
+role,research,Research and Science,35,33,94.3,25.0,12.91,55.0
+role,administrative,Administrative,35,18,51.4,13.47,9.0,22.0
+role,warehouse,Warehouse,34,17,50.0,13.16,12.71,16.0
+role,nurse,Nursing,28,28,100.0,20.79,17.5,35.2
+role,consultant,Consultant,20,20,100.0,90.0,45.0,195.0
+role,finance,Finance and Accounting,7,6,85.7,22.5,13.0,22.5
+role,manufacturing,Manufacturing and Production,7,4,57.1,14.0,12.21,19.0
+role,operations,Operations and Supply Chain,5,3,60.0,13.71,9.0,28.0
+city,london,London,528,485,91.9,24.0,5.0,195.0
+city,manchester,Manchester,78,62,79.5,14.52,9.0,90.0
+city,birmingham,Birmingham,57,44,77.2,15.59,8.0,120.0
+city,edinburgh,Edinburgh,49,22,44.9,13.04,12.71,50.0
+city,bristol,Bristol,38,33,86.8,14.99,12.71,41.0
+city,belfast,Belfast,37,24,64.9,13.57,11.56,70.0
+city,glasgow,Glasgow,35,22,62.9,13.68,8.0,90.0
+city,leeds,Leeds,33,27,81.8,15.08,8.4,55.0
+city,cambridge,Cambridge,25,18,72.0,13.28,12.81,45.0
+city,reading,Reading,18,12,66.7,13.79,8.0,38.0
+city,cardiff,Cardiff,12,10,83.3,24.74,12.71,90.0
+city,brighton,Brighton,12,9,75.0,24.86,12.71,35.0
+city,norwich,Norwich,12,7,58.3,13.64,8.0,17.0
+city,inverness,Inverness,11,7,63.6,13.45,12.71,16.87
+city,nottingham,Nottingham,11,5,45.5,13.18,8.0,14.48
+city,newtownabbey,Newtownabbey,11,4,36.4,13.1,12.71,13.95
+city,southampton,Southampton,10,8,80.0,13.68,12.71,70.0
+city,carlisle,Carlisle,10,6,60.0,13.51,12.71,19.0
+city,leicester,Leicester,10,6,60.0,14.09,8.0,20.59
+city,poole,Poole,10,6,60.0,13.49,12.71,20.0
