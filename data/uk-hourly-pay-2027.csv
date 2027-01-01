@@ -1,67 +1,67 @@
 section,slug,name,active,at_or_above_13_21,share_at_or_above_13_21,median_gbp_hour,min_gbp_hour,max_gbp_hour
-total,united-kingdom,All UK hourly GBP ads,2017,1426,70.7,13.68,8.0,65.0
-employer,royal-mail,Royal Mail,355,335,94.4,13.68,12.71,16.24
-employer,tesco,Tesco,234,234,100.0,13.7,13.28,15.59
-employer,co-op-group,Co-op Group,114,75,65.8,13.47,13.04,15.22
-employer,asda,Asda,94,34,36.2,13.1,13.1,15.64
-employer,sanctuary-housing-association,Sanctuary Housing Association,89,68,76.4,13.54,12.71,21.97
-employer,bupa,Bupa,75,32,42.7,13.1,12.75,32.0
+total,united-kingdom,All UK hourly GBP ads,1958,1396,71.3,13.68,8.0,65.0
+employer,royal-mail,Royal Mail,328,309,94.2,13.68,12.71,16.24
+employer,tesco,Tesco,254,254,100.0,13.7,13.28,15.59
+employer,co-op-group,Co-op Group,120,71,59.2,13.24,13.04,15.22
+employer,sanctuary-housing-association,Sanctuary Housing Association,90,69,76.7,13.54,12.71,21.97
+employer,asda,Asda,84,28,33.3,13.1,13.1,15.64
 employer,dck-group,DCK Group,72,2,2.8,12.71,12.71,13.71
-employer,nandos,Nando’s,64,21,32.8,12.9,8.2,14.29
-employer,nuffield-health,Nuffield Health,63,30,47.6,13.1,12.84,35.0
-employer,bright-horizons,Bright Horizons,53,51,96.2,14.24,12.94,15.0
-employer,circle-health,Circle Health,46,32,69.6,20.0,12.71,50.0
-employer,serco,Serco,41,34,82.9,13.56,8.0,19.57
+employer,bupa,Bupa,66,29,43.9,13.1,12.75,32.0
+employer,nuffield-health,Nuffield Health,63,32,50.8,13.35,12.84,35.0
+employer,nandos,Nando’s,62,16,25.8,12.71,8.2,14.29
+employer,bright-horizons,Bright Horizons,52,50,96.2,14.24,12.94,15.0
+employer,circle-health,Circle Health,45,32,71.1,20.0,12.71,50.0
+employer,serco,Serco,39,33,84.6,13.56,8.0,19.57
 employer,emed-group,EMED Group,39,19,48.7,12.96,12.71,14.65
-employer,stagecoach,Stagecoach,35,33,94.3,15.27,13.13,20.48
-employer,the-gym,The Gym,34,0,0.0,12.71,12.71,12.75
-employer,priory-group,Priory Group,28,28,100.0,13.45,13.45,65.0
-employer,currys-plc,Currys plc,27,6,22.2,12.71,12.71,13.86
-employer,david-lloyd,David Lloyd,25,22,88.0,14.16,13.0,45.0
-employer,pret-a-manger,Pret A Manger,25,19,76.0,13.85,12.8,14.55
-employer,hilton-worldwide-holdings,Hilton Worldwide Holdings,25,10,40.0,12.95,12.71,20.0
-employer,moto-hospitality,Moto Hospitality,24,8,33.3,12.9,10.82,14.9
-employer,biffa,Biffa,23,22,95.7,16.87,12.71,22.13
-employer,g4s,G4S,23,21,91.3,14.26,12.71,16.0
+employer,the-gym,The Gym,37,0,0.0,12.71,12.71,12.75
+employer,pret-a-manger,Pret A Manger,32,25,78.1,13.85,12.8,15.8
+employer,currys-plc,Currys plc,31,6,19.4,12.71,12.71,13.86
+employer,stagecoach,Stagecoach,30,28,93.3,15.26,13.13,19.89
+employer,priory-group,Priory Group,29,29,100.0,13.45,13.45,65.0
+employer,g4s,G4S,29,27,93.1,14.26,12.71,16.0
+employer,david-lloyd,David Lloyd,24,21,87.5,14.53,13.0,45.0
 employer,ssp-deutschland,SSP Deutschland,23,13,56.5,13.35,12.71,15.7
-employer,marriott-international,Marriott International,21,17,81.0,14.25,12.75,18.13
-role,part-time,Part-Time,778,519,66.7,13.68,8.0,50.0
-role,driver,Driver,470,440,93.6,13.68,12.71,19.87
-role,retail,Retail and Hospitality,400,138,34.5,13.04,8.2,37.0
-role,sales,Sales,116,15,12.9,12.71,8.84,14.1
-role,social-care,Care and Social Work,110,78,70.9,13.45,8.0,48.0
-role,cleaning,Cleaning and Housekeeping,78,30,38.5,13.07,10.85,37.0
-role,healthcare,Healthcare,75,50,66.7,14.1,12.71,65.0
-role,teacher,Teaching and Education,74,63,85.1,14.36,8.0,50.0
-role,administrative,Administrative,47,22,46.8,13.1,8.0,15.05
-role,customer-support,Customer Support,35,25,71.4,13.5,12.71,26.0
-role,nurse,Nursing,30,29,96.7,21.35,12.82,30.0
-role,warehouse,Warehouse,30,22,73.3,14.15,12.71,27.0
-role,internship,Internship,30,17,56.7,13.6,8.0,27.5
-role,technician,Technician and Trades,25,22,88.0,17.5,8.0,26.0
-role,chef,Chef and Cook,20,18,90.0,13.54,12.71,26.0
-role,security-guard,Security Guard,12,10,83.3,13.45,12.71,14.26
+employer,biffa,Biffa,22,22,100.0,16.87,15.05,22.13
+employer,hilton-worldwide-holdings,Hilton Worldwide Holdings,20,9,45.0,13.02,12.71,20.0
+employer,marriott-international,Marriott International,19,16,84.2,14.25,12.79,18.13
+employer,moto-hospitality,Moto Hospitality,18,6,33.3,12.9,12.9,14.9
+role,part-time,Part-Time,734,494,67.3,13.68,8.0,50.0
+role,driver,Driver,443,415,93.7,13.68,12.71,22.63
+role,retail,Retail and Hospitality,399,137,34.3,13.04,8.2,37.0
+role,sales,Sales,123,20,16.3,12.71,8.84,14.1
+role,social-care,Care and Social Work,108,78,72.2,13.45,8.0,48.0
+role,healthcare,Healthcare,74,50,67.6,14.16,12.71,65.0
+role,cleaning,Cleaning and Housekeeping,68,25,36.8,12.9,12.71,37.0
+role,teacher,Teaching and Education,64,61,95.3,14.41,8.0,50.0
+role,administrative,Administrative,39,20,51.3,13.21,8.0,15.03
+role,customer-support,Customer Support,36,27,75.0,13.45,12.75,26.0
+role,nurse,Nursing,31,30,96.8,21.4,12.82,30.0
+role,warehouse,Warehouse,28,21,75.0,14.3,12.71,27.0
+role,internship,Internship,24,15,62.5,14.27,8.0,27.5
+role,technician,Technician and Trades,20,18,90.0,17.5,8.0,26.0
+role,chef,Chef and Cook,19,17,89.5,13.5,12.71,26.0
+role,security-guard,Security Guard,14,12,85.7,13.86,12.71,15.0
 role,finance,Finance and Accounting,10,9,90.0,14.23,13.09,22.5
 role,manufacturing,Manufacturing and Production,7,2,28.6,13.1,12.71,17.64
 role,account-executive,Account Executive,6,6,100.0,13.86,13.86,13.86
 role,physical-therapist,Physical Therapist,6,6,100.0,24.0,20.0,25.1
-city,london,London,138,116,84.1,14.29,12.71,39.04
-city,manchester,Manchester,33,24,72.7,13.68,12.71,46.0
-city,glasgow,Glasgow,31,15,48.4,13.19,11.56,28.0
-city,birmingham,Birmingham,29,14,48.3,12.91,8.2,36.5
-city,belfast,Belfast,25,19,76.0,13.68,11.56,22.35
-city,edinburgh,Edinburgh,24,16,66.7,13.68,12.71,37.0
+city,london,London,134,113,84.3,14.29,12.71,39.04
+city,manchester,Manchester,35,25,71.4,13.68,12.71,46.0
+city,glasgow,Glasgow,30,15,50.0,13.32,11.56,28.0
+city,birmingham,Birmingham,28,15,53.6,13.23,8.2,36.5
+city,edinburgh,Edinburgh,27,19,70.4,13.68,12.71,37.0
 city,bristol,Bristol,23,21,91.3,14.1,12.71,41.0
-city,leeds,Leeds,19,11,57.9,13.43,12.71,33.0
-city,exeter,Exeter,16,13,81.2,13.89,12.71,25.0
-city,southampton,Southampton,16,12,75.0,13.46,12.71,15.59
-city,oxford,Oxford,14,10,71.4,14.03,12.71,32.0
+city,belfast,Belfast,23,17,73.9,13.68,11.56,22.35
+city,exeter,Exeter,19,14,73.7,13.87,12.71,25.0
+city,southampton,Southampton,18,13,72.2,13.57,12.71,15.59
+city,leeds,Leeds,17,10,58.8,13.43,12.71,33.0
 city,cardiff,Cardiff,14,9,64.3,13.36,12.71,17.14
-city,reading,Reading,14,9,64.3,13.93,12.71,25.0
 city,brighton,Brighton,13,10,76.9,13.56,12.71,50.0
-city,guildford,Guildford,13,8,61.5,13.56,12.71,25.0
-city,leicester,Leicester,11,9,81.8,14.44,8.0,20.9
+city,oxford,Oxford,13,9,69.2,14.0,12.71,32.0
+city,reading,Reading,13,8,61.5,14.18,12.71,25.0
+city,guildford,Guildford,12,7,58.3,13.56,12.71,25.0
 city,chester,Chester,11,7,63.6,13.35,12.71,21.75
 city,bedford,Bedford,10,8,80.0,14.54,12.71,24.0
-city,bournemouth,Bournemouth,10,8,80.0,13.81,12.72,26.0
-city,nottingham,Nottingham,10,7,70.0,13.62,12.71,16.87
+city,liverpool,Liverpool,10,6,60.0,13.43,12.71,13.7
+city,york,York,10,5,50.0,13.17,12.71,14.1
+city,ipswich,Ipswich,9,8,88.9,13.56,12.71,16.87
